@@ -1,0 +1,196 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.backButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.title {
+    margin: 0 !important;
+    color: #1890ff;
+}
+
+.loadingWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    gap: 16px;
+}
+
+.loadingText {
+    font-size: 16px;
+    color: #666;
+    margin: 0;
+}
+
+.errorWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    gap: 24px;
+    text-align: center;
+}
+
+.contentWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.mainCard {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    border: none;
+}
+
+.userHeader {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 8px 0;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1890ff, #722ed1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.avatarIcon {
+    font-size: 32px;
+    color: white;
+}
+
+.userInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.userName {
+    margin: 0 !important;
+    color: #262626;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.username {
+    font-size: 16px;
+    color: #1890ff;
+    font-weight: 500;
+}
+
+.email {
+    font-size: 14px;
+    color: #666;
+}
+
+.detailCard {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    border: none;
+}
+
+.detailCard .ant-card-head {
+    background-color: #fafafa;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.detailCard .ant-card-head-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #262626;
+    font-weight: 600;
+}
+
+.detailCard .ant-descriptions-bordered .ant-descriptions-item-label {
+    background-color: #fafafa;
+    font-weight: 500;
+    color: #262626;
+    width: 30%;
+}
+
+.detailCard .ant-descriptions-bordered .ant-descriptions-item-content {
+    background-color: white;
+    color: #595959;
+}
+
+.detailCard .ant-descriptions-item-content a {
+    color: #1890ff;
+    text-decoration: none;
+}
+
+.detailCard .ant-descriptions-item-content a:hover {
+    color: #40a9ff;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+    
+    .userHeader {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+    
+    .avatar {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .avatarIcon {
+        font-size: 24px;
+    }
+    
+    .userName {
+        font-size: 20px !important;
+    }
+    
+    .detailCard .ant-descriptions-bordered .ant-descriptions-item-label {
+        width: 40%;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    
+    .title {
+        font-size: 20px !important;
+    }
+    
+    .detailCard .ant-descriptions-bordered .ant-descriptions-item-label {
+        width: 100%;
+        text-align: left;
+    }
+}
